@@ -42,6 +42,7 @@ The node sets `usableAsTool: true`, so an AI Agent can call it as a tool (set
 npm install
 npm run lint
 npm run build
+npm test         # builds, then checks the request each operation sends; no network
 npm run dev      # n8n with the node loaded, hot reload
 ```
 
